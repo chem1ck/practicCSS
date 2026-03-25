@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Про мене</title>
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="../styles/responsive.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav>
+            <ul class="nav-list">
+                <li><a href="../index.html">Головна</a></li>
+                <li><a href="about.html" class="active">Про мене</a></li>
+                <li><a href="contact.html">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section>
+            <h1>Про мене</h1>
+            
+            <div class="two-column">
+                <div class="card">
+                    <h2>Хто я?</h2>
+                    <p>Я початківець у веб-розробці. Вивчаю HTML, CSS та основи створення сучасних сайтів.</p>
+                    <p>Ця сторінка демонструє роботу з Flexbox-сіткою, де цей текст знаходиться зліва, а аудіоплеєр — справа.</p>
+                </div>
+                
+                <div class="card media-card">
+                    <h3>Моя улюблена музика</h3>
+                    <audio controls>
+                        <source src="https://www.w3schools.com/html/horse.ogg" type="audio/ogg">
+                        Ваш браузер не підтримує аудіо елемент.
+                    </audio>
+                    <p class="media-caption">Спокійна мелодія для програмування</p>
+                </div>
+            </div>
+
+            <div class="card media-card">
+                <h2>Моє відео</h2>
+                <video controls muted>
+                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                    Ваш браузер не підтримує відео тег.
+                </video>
+                <p class="media-caption">Короткий тестовий відеоролик (приклад інтеграції)</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2024 Мій перший сайт. Усі права захищено.</p>
+    </footer>
+</body>
+</html>

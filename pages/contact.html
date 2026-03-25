@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти</title>
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="../styles/responsive.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav>
+            <ul class="nav-list">
+                <li><a href="../index.html">Головна</a></li>
+                <li><a href="about.html">Про мене</a></li>
+                <li><a href="contact.html" class="active">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section>
+            <h1>Зв'яжіться зі мною</h1>
+            
+            <div class="card">
+                <h2>Форма зворотного зв'язку</h2>
+                <form action="#" method="POST" class="contact-form">
+                    
+                    <div>
+                        <label for="name">Ваше ім'я:</label>
+                        <input type="text" id="name" name="name" required placeholder="Введіть ваше ім'я">
+                    </div>
+                    
+                    <div>
+                        <label for="email">Ваш Email:</label>
+                        <input type="email" id="email" name="email" required placeholder="email@example.com">
+                    </div>
+
+                    <div>
+                        <label for="topic">Тема звернення:</label>
+                        <select id="topic" name="topic">
+                            <option value="job">Пропозиція роботи</option>
+                            <option value="collab">Співпраця</option>
+                            <option value="other">Інше</option>
+                        </select>
+                    </div>
+
+                    <fieldset>
+                        <legend>Як вам зручніше отримати відповідь?</legend>
+                        <div class="radio-group">
+                            <input type="radio" id="reply-email" name="reply" value="email" checked>
+                            <label for="reply-email">На email</label>
+                        </div>
+                        <div class="radio-group">
+                            <input type="radio" id="reply-phone" name="reply" value="phone">
+                            <label for="reply-phone">За телефоном</label>
+                        </div>
+                    </fieldset>
+
+                    <div>
+                        <label for="message">Ваше повідомлення:</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Напишіть ваше повідомлення тут..."></textarea>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="consent" name="consent" required>
+                        <label for="consent">Я погоджуюсь на обробку персональних даних</label>
+                    </div>
+
+                    <button type="submit">Надіслати повідомлення</button>
+                    
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2024 Мій перший сайт. Усі права захищено.</p>
+    </footer>
+</body>
+</html>
